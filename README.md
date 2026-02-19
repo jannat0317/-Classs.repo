@@ -8,7 +8,6 @@ int main()
 	 cout<<"enter numbers for 3 d array or matrix:";
 	 //input loop for 3d array
 	 int i,j,k;
-	 for(i=0;i<2;i++)
 	 {
 	 	for(j=0;j<2;j++)
 	 	{
